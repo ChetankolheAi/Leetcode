@@ -20,6 +20,7 @@
 | [0074-search-a-2d-matrix](https://github.com/ChetankolheAi/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/ChetankolheAi/Leetcode/tree/master/0078-subsets) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ChetankolheAi/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0118-pascals-triangle](https://github.com/ChetankolheAi/Leetcode/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/ChetankolheAi/Leetcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ChetankolheAi/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0179-largest-number](https://github.com/ChetankolheAi/Leetcode/tree/master/0179-largest-number) |
@@ -136,6 +137,7 @@
 | [0055-jump-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/ChetankolheAi/Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0118-pascals-triangle](https://github.com/ChetankolheAi/Leetcode/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/ChetankolheAi/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/ChetankolheAi/Leetcode/tree/master/0338-counting-bits) |
