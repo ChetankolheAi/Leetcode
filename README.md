@@ -281,6 +281,7 @@
 | [0148-sort-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0148-sort-list) |
 | [0705-design-hashset](https://github.com/ChetankolheAi/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ChetankolheAi/Leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0707-design-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Recursion
 |  |
@@ -391,6 +392,7 @@
 | ------- |
 | [0705-design-hashset](https://github.com/ChetankolheAi/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ChetankolheAi/Leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0707-design-linked-list) |
 | [0933-number-of-recent-calls](https://github.com/ChetankolheAi/Leetcode/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ChetankolheAi/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Queue
