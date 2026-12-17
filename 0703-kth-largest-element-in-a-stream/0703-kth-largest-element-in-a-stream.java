@@ -8,11 +8,15 @@ class KthLargest {
         for(int i=0;i<nums.length;i++){
             li.add(nums[i]);
         }
+        Collections.sort(li);
     }
     
     public int add(int val) {
-        li.add(val);
-        Collections.sort(li);
+        int i = 0;
+        while(i<li.size() && li.get(i)<val){
+            i++;
+        }
+        li.add(i,val);
         int index = li.size()-k;
         return li.get(index);
     }
