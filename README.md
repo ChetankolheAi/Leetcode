@@ -204,6 +204,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ChetankolheAi/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ChetankolheAi/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3886-sum-of-sortable-integers](https://github.com/ChetankolheAi/Leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/ChetankolheAi/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Geometry
 |  |
 | ------- |
@@ -394,6 +395,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ChetankolheAi/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ChetankolheAi/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ChetankolheAi/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/ChetankolheAi/Leetcode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Design
 |  |
 | ------- |
