@@ -4,19 +4,16 @@ class Solution {
         StringBuilder sb = new StringBuilder();
         
         char ch = s.charAt(0);
-        for(int i = 0 ; i<s.length() ; i++){
+        for(int i = 0 ; i<s.length() ; i++)
+        {
             
-            if(s.charAt(i)>= 'a' && s.charAt(i)<= 'z'){
+            if(s.charAt(i)>= 'a' && s.charAt(i)<= 'z')
+            {
                 sb.append(s.charAt(i));
                 ch = s.charAt(i);
             }
-            else{
-                int toAdd = s.charAt(i) - '0';            
-                char newCh = (char)(ch+toAdd);
-
-                sb.append(newCh);
-            }
-            
+            else sb.append((char)(ch+(s.charAt(i) - '0')));
+                        
         }
         return sb.toString();
     }
