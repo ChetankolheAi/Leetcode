@@ -6,19 +6,20 @@ class Solution {
     public void Solve(int[] can ,int j, int target)
     {   
 
-        if(sum > target){
-            return ;
-        }
+        if(sum > target) return;
+    
         if(sum == target){
             ans.add(new ArrayList<>(li));
-            return ;
+            return;
         }
         for( int i = j ; i < can.length ; i++ )
         {
             sum += can[i];
             li.add(can[i]);
-            System.out.println(li.get(0) +","+ sum);
+          
             Solve(can ,i, target);
+
+            //BackTrack
             sum -= can[i];
             li.remove(li.size()-1);
            
