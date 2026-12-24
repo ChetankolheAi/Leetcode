@@ -10,9 +10,10 @@ class Solution {
 
         li.add(i);
         Solve(n , k , i+1);
+        //Backtrack
         li.remove(li.size()-1);
         Solve(n , k , i+1);
-        
+
         return;
     }
     public List<List<Integer>> combine(int n, int k) {
