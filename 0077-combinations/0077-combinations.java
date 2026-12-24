@@ -12,6 +12,7 @@ class Solution {
         Solve(n , k , i+1);
         li.remove(li.size()-1);
         Solve(n , k , i+1);
+        
         return;
     }
     public List<List<Integer>> combine(int n, int k) {
