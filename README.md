@@ -306,6 +306,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0141-linked-list-cycle](https://github.com/ChetankolheAi/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0148-sort-list) |
+| [0206-reverse-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/ChetankolheAi/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ChetankolheAi/Leetcode/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0707-design-linked-list) |
@@ -315,6 +316,7 @@
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/ChetankolheAi/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/ChetankolheAi/Leetcode/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/ChetankolheAi/Leetcode/tree/master/0509-fibonacci-number) |
 | [2487-remove-nodes-from-linked-list](https://github.com/ChetankolheAi/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Stack
