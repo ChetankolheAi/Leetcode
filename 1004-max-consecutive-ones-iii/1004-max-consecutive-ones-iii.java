@@ -1,31 +1,29 @@
 class Solution {
     public int longestOnes(int[] nums, int k) {
-    
-        int maxLength = 0;
-        int crrlength = 0;
-        int leftCounter = 0;
-        for(int i=0;i<nums.length;i++){
-            
-            if(nums[i]==1){
-                crrlength++;
+        int countZero = 0;
+        int i = 0;
+        int j = 0;
+        int maxSize = Integer.MIN_VALUE;
+        while(j<nums.length && i <nums.length){
+            if(nums[j]==1){
+                j++;
             }
-            else if(nums[i]==0 && k!=0){
-                k--;
-                crrlength++;
-            }
-            else if(nums[i]==0 && k==0){
-                maxLength = Math.max(maxLength,crrlength);
-                while(nums[leftCounter]!=0){
-                    leftCounter++;
+            else if(nums[j]==0){
+                if(countZero < k){
+                    countZero++;
                 }
-                leftCounter++;
-                crrlength = i-leftCounter+1;
-
+                else if(countZero==k){
+                    maxSize = Math.max(maxSize , (j-i)+1);
+                    while(nums[i]!=0){
+                        i++;
+                    }
+                    i++;
+                }
+                j++;
             }
 
         }
-        maxLength = Math.max(maxLength,crrlength);
-        return maxLength;
-
+        maxSize = Math.max(maxSize , (j-i)+1);
+        return maxSize-1;
     }
 }
