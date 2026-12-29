@@ -13,7 +13,7 @@ class Solution {
                     countZero++;
                 }
                 else if(countZero==k){
-                    maxSize = Math.max(maxSize , (j-i)+1);
+                    maxSize = Math.max(maxSize , (j-i));
                     while(nums[i]!=0){
                         i++;
                     }
@@ -23,7 +23,7 @@ class Solution {
             }
 
         }
-        maxSize = Math.max(maxSize , (j-i)+1);
-        return maxSize-1;
+        maxSize = Math.max(maxSize , j-i);
+        return maxSize;
     }
 }
