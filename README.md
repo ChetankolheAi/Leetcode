@@ -15,6 +15,7 @@
 | [0041-first-missing-positive](https://github.com/ChetankolheAi/Leetcode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ChetankolheAi/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0045-jump-game-ii) |
+| [0047-permutations-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0047-permutations-ii) |
 | [0054-spiral-matrix](https://github.com/ChetankolheAi/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0059-spiral-matrix-ii) |
@@ -173,6 +174,7 @@
 |  |
 | ------- |
 | [0018-4sum](https://github.com/ChetankolheAi/Leetcode/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0047-permutations-ii) |
 | [0148-sort-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0148-sort-list) |
 | [0179-largest-number](https://github.com/ChetankolheAi/Leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ChetankolheAi/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -397,6 +399,7 @@
 | [0037-sudoku-solver](https://github.com/ChetankolheAi/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/ChetankolheAi/Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/ChetankolheAi/Leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/ChetankolheAi/Leetcode/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/ChetankolheAi/Leetcode/tree/master/0301-remove-invalid-parentheses) |
