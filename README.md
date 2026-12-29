@@ -152,6 +152,7 @@
 | [0055-jump-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/ChetankolheAi/Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0096-unique-binary-search-trees](https://github.com/ChetankolheAi/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/ChetankolheAi/Leetcode/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/ChetankolheAi/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0213-house-robber-ii) |
@@ -202,6 +203,7 @@
 | [0043-multiply-strings](https://github.com/ChetankolheAi/Leetcode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/ChetankolheAi/Leetcode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/ChetankolheAi/Leetcode/tree/master/0062-unique-paths) |
+| [0096-unique-binary-search-trees](https://github.com/ChetankolheAi/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ChetankolheAi/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/ChetankolheAi/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/ChetankolheAi/Leetcode/tree/master/0268-missing-number) |
@@ -536,6 +538,7 @@
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/ChetankolheAi/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/ChetankolheAi/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/ChetankolheAi/Leetcode/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ChetankolheAi/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
@@ -570,6 +573,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/ChetankolheAi/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/ChetankolheAi/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ChetankolheAi/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/ChetankolheAi/Leetcode/tree/master/0450-delete-node-in-a-bst) |
@@ -580,6 +584,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/ChetankolheAi/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/ChetankolheAi/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/ChetankolheAi/Leetcode/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ChetankolheAi/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
