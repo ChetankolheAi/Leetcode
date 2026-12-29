@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/ChetankolheAi/Leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/ChetankolheAi/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0018-4sum](https://github.com/ChetankolheAi/Leetcode/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/ChetankolheAi/Leetcode/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/ChetankolheAi/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/ChetankolheAi/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/ChetankolheAi/Leetcode/tree/master/0039-combination-sum) |
@@ -235,6 +236,7 @@
 | [0005-longest-palindromic-substring](https://github.com/ChetankolheAi/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0018-4sum](https://github.com/ChetankolheAi/Leetcode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0031-next-permutation](https://github.com/ChetankolheAi/Leetcode/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/ChetankolheAi/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/ChetankolheAi/Leetcode/tree/master/0086-partition-list) |
