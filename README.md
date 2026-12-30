@@ -52,6 +52,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/ChetankolheAi/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/ChetankolheAi/Leetcode/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/ChetankolheAi/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [1140-stone-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/1140-stone-game-ii) |
 | [1254-number-of-closed-islands](https://github.com/ChetankolheAi/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ChetankolheAi/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ChetankolheAi/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -171,6 +172,7 @@
 | [0877-stone-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/ChetankolheAi/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1137-n-th-tribonacci-number](https://github.com/ChetankolheAi/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1140-stone-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/1140-stone-game-ii) |
 | [1143-longest-common-subsequence](https://github.com/ChetankolheAi/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ChetankolheAi/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3393-count-paths-with-the-given-xor-value](https://github.com/ChetankolheAi/Leetcode/tree/master/3393-count-paths-with-the-given-xor-value) |
@@ -220,6 +222,7 @@
 | [0836-rectangle-overlap](https://github.com/ChetankolheAi/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/ChetankolheAi/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1140-stone-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ChetankolheAi/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ChetankolheAi/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2235-add-two-integers](https://github.com/ChetankolheAi/Leetcode/tree/master/2235-add-two-integers) |
@@ -400,6 +403,7 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/ChetankolheAi/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [1140-stone-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ChetankolheAi/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/ChetankolheAi/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ChetankolheAi/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
@@ -769,12 +773,15 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/1140-stone-game-ii) |
 ## Game Theory
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/1140-stone-game-ii) |
 ## Zero-Sum Game
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/ChetankolheAi/Leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->
