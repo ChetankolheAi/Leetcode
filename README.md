@@ -213,6 +213,7 @@
 | [0096-unique-binary-search-trees](https://github.com/ChetankolheAi/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ChetankolheAi/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/ChetankolheAi/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0258-add-digits](https://github.com/ChetankolheAi/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/ChetankolheAi/Leetcode/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/ChetankolheAi/Leetcode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ChetankolheAi/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -380,6 +381,7 @@
 | [0043-multiply-strings](https://github.com/ChetankolheAi/Leetcode/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/ChetankolheAi/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/ChetankolheAi/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0258-add-digits](https://github.com/ChetankolheAi/Leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/ChetankolheAi/Leetcode/tree/master/0415-add-strings) |
 | [0498-diagonal-traverse](https://github.com/ChetankolheAi/Leetcode/tree/master/0498-diagonal-traverse) |
 | [1441-build-an-array-with-stack-operations](https://github.com/ChetankolheAi/Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
@@ -665,6 +667,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/ChetankolheAi/Leetcode/tree/master/0258-add-digits) |
 | [2614-prime-in-diagonal](https://github.com/ChetankolheAi/Leetcode/tree/master/2614-prime-in-diagonal) |
 ## Manacher
 |  |
