@@ -3,23 +3,16 @@ class Solution {
         if(p==nums.length-1) return true;
         if(p>=nums.length) return false;
         
-        if(dp[p]!=-1) {
+        if(dp[p]!=-1) 
+        {
             if(dp[p] == 0) return false;
-            else{
-                return true;
-            }
+            else return true;
         }
-        boolean n = false;
         for(int j = 1 ; j <= nums[p] ; j++){
-            n = Solve(nums, p+j , dp);
-            if(n){
-                dp[p] = 1;
-                return n;
-            }
+            if(Solve(nums, p+j , dp)) return (dp[p] = 1) == 1;
         }
-        if(n) dp[p] = 1;
-        if(!n) dp[p] = 0;
-        return n;
+        dp[p] = 0;
+        return false;
     }
     public boolean canJump(int[] nums) {
         int dp[] = new int[nums.length];
