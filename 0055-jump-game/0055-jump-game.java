@@ -1,17 +1,29 @@
 class Solution {
-    public boolean Solve(int[] dp ,int[] nums , int i){
-        if (i >= nums.length) return false;
-        if (i == nums.length - 1) return true;
-        if (dp[i] != -1) return dp[i] == 1;
-
-        for (int j = 1; j <= nums[i]; j++) if(Solve(dp, nums, i + j)) return (dp[i] = 1) == 1;
-
-        dp[i] = 0;
-        return false;
+    public boolean Solve(int[] nums , int p , int[] dp){
+        if(p==nums.length-1) return true;
+        if(p>=nums.length) return false;
+        
+        if(dp[p]!=-1) {
+            if(dp[p] == 0) return false;
+            else{
+                return true;
+            }
+        }
+        boolean n = false;
+        for(int j = 1 ; j <= nums[p] ; j++){
+            n = Solve(nums, p+j , dp);
+            if(n){
+                dp[p] = 1;
+                return n;
+            }
+        }
+        if(n) dp[p] = 1;
+        if(!n) dp[p] = 0;
+        return n;
     }
     public boolean canJump(int[] nums) {
         int dp[] = new int[nums.length];
-        Arrays.fill(dp,-1);
-        return Solve(dp,nums,0);
+        Arrays.fill(dp , -1);
+        return Solve(nums , 0 , dp);
     }
 }
